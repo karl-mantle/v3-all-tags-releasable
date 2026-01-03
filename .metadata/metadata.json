@@ -1,0 +1,12 @@
+{
+  "name" : "All Tags Releasable",
+	"id" : "",
+  "version" : "1.0.0",
+  "supported_game_version" : "1.9.*",
+  "short_description" : "An overwrite for Victoria 3 which allows any vanilla tag (countries) to be released.",
+  "tags" : [],
+  "relationships" : [],
+  "game_custom_data" : {
+    "multiplayer_synchronized" : true
+  }
+}
