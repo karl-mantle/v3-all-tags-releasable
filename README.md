@@ -1,5 +1,5 @@
 # v3-all-tags-releasable
 
-All vanilla tags are now releasable.
+An override for Victoria 3 which allows every vanilla tag (country) to be released.
 
-**Note:** Incompatible with any mod that touches vanilla file `00_releasable_countries.txt`.
+Incompatible with any mod that modifies the game file `/game/common/country_creation/00_releasable_countries.txt`.
