@@ -1,9 +1,9 @@
 {
   "name": "All Tags Releasable",
   "id": "",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "supported_game_version": "1.12.*",
-  "short_description": "An override for Victoria 3 which allows every vanilla tag (country) to be released.",
+  "short_description": "An override for Victoria 3 which allows any vanilla tag (country) to be released without restriction.",
   "tags": [],
   "relationships": [],
   "game_custom_data": {
