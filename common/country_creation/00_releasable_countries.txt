@@ -216,9 +216,8 @@ ANK = {
 
 ANL = {
 	states = {
-		STATE_ANDALUSIA
-		STATE_BADAJOZ
-		STATE_GRANADA
+		STATE_LOWER_ANDALUSIA
+		STATE_UPPER_ANDALUSIA
 	}
 	ai_will_do = { always = no }
 }
@@ -343,7 +342,7 @@ ASA = {
 
 ASH = {
 	states = {
-		STATE_GHANA
+		STATE_GOLD_COAST
 	}
 	ai_will_do = { always = no }
 }
@@ -1014,8 +1013,8 @@ BYZ = {
 		STATE_SKOPIA
 		STATE_NORTHERN_THRACE
 		STATE_BULGARIA
-		STATE_SOUTHERN_SERBIA
-		STATE_NORTHERN_SERBIA
+		STATE_WESTERN_SERBIA
+		STATE_EASTERN_SERBIA
 		STATE_PELOPONNESE
 		STATE_IONIAN_ISLANDS
 		STATE_ATTICA
@@ -1080,9 +1079,9 @@ CAR = {
 
 CAS = {
 	states = {
-		STATE_ASTURIAS
-		STATE_CASTILE
-		STATE_TOLEDO
+		STATE_OLD_CASTILE
+		STATE_NEW_CASTILE
+		STATE_MURCIA
 	}
 	ai_will_do = { always = no }
 }
@@ -1444,7 +1443,7 @@ CTR = {
 
 CUB = {
 	states = {
-		STATE_CUBA
+		STATE_CENTRAL_CUBA STATE_WESTERN_CUBA STATE_EASTERN_CUBA
 	}
 	ai_will_do = { always = no }
 }
@@ -1456,6 +1455,18 @@ CYP = {
 		STATE_CYPRUS
 	}
 	ai_will_do = { always = no }
+}
+
+# Cyrenaica
+
+CYR = {
+	states = {
+		STATE_LIBYA
+	}
+
+	ai_will_do = { always = no }
+
+	required_num_states = 1
 }
 
 # CZH Czechoslovakia
@@ -1901,6 +1912,18 @@ FTR = {
 		xF0F041 x6566A0 x313645 x21A0F5 x2A22CB xB03040	x696F38 x15407B x12B16A
     }
     ai_will_do = { always = no }
+}
+
+# Fezzan
+
+FZN = {
+	states = {
+		STATE_LIBYAN_DESERT
+	}
+
+	ai_will_do = { always = no }
+
+	required_num_states = 1
 }
 
 # GAL Galicia-Lodomeria
@@ -3167,7 +3190,7 @@ LEB = {
 # LGA Lega
 
 LGA = {
-	owned_provinces = {
+	provinces = {
 		x9D9072 x401860 xE06714 x15439F xADE217 x563D5E x153063 xC6AF9F x85AB59 xFD986B x91E008 xE2A642 x67535D x135F4B xDAB788
 	}
     ai_will_do = { always = no }
@@ -3870,7 +3893,7 @@ NAS = {
 
 NAV = {
 	states = {
-		STATE_NAVARRA
+		STATE_BASQUE_COUNTRY
 	}
 	ai_will_do = { always = no }
 }
@@ -4546,7 +4569,8 @@ PRU = {
 		STATE_POMERANIA
 		STATE_WEST_PRUSSIA
 		STATE_EAST_PRUSSIA
-		STATE_SILESIA
+		STATE_LOWER_SILESIA
+		STATE_UPPER_SILESIA
 		STATE_POSEN
 	}
 	required_num_states = 3
@@ -5473,10 +5497,23 @@ TRE = {
 
 # TRH Turkestan
 
-TRH = {
-	use_culture_states = yes
+TRH = { 
+	states = {
+		STATE_FERGANA
+		STATE_UZBEKIA
+		STATE_KIRGHIZIA
+		STATE_KHIVA
+		STATE_MERZ
+		STATE_BALKH
+		STATE_TAJIKISTAN
+		STATE_TURKMENIA
+		STATE_SYRDARYA
+		STATE_JETISY
+	}
 
-    ai_will_do = { always = no }
+	ai_will_do = { always = no }
+
+	required_num_states = 5
 }
 
 # TRI Tripolitania
@@ -5503,7 +5540,7 @@ TRK = {
 
 TRM = {
     states = {
-    
+		STATE_TURKMENIA
     }
     ai_will_do = { always = no }
 }
