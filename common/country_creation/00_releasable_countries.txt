@@ -3724,7 +3724,11 @@ MCH = {
 # MCO Michoacán
 
 MCO = {
-    use_culture_states = yes
+    states = {
+        STATE_JALISCO
+        STATE_BAJIO
+        STATE_GUERRERO
+    }
     ai_will_do = { always = no }
 }
 
