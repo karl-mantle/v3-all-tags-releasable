@@ -1,0 +1,13 @@
+{
+  "name": "All Tags Releasable",
+  "id": "",
+  "version": "1.0.3",
+  "supported_game_version": "1.15.*",
+  "short_description": "Adds all vanilla Victoria 3 tags to the releasable nations tab and removes conditions for their release e.g. researched Nationalism.",
+  "picture": "thumbnail.png",
+  "tags": [],
+  "relationships": [],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}
