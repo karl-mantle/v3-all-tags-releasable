@@ -2,15 +2,19 @@
 
 Game version: **1.15** (Ivan-Chai)
 
-An override for Victoria 3 which allows any vanilla tag (country) to be released without restriction. Bonus: they now show in alphabetical order too.
+An override for Victoria 3 which allows any vanilla tag (country) to be released without restriction (mostly). Bonus: they now show in alphabetical order too.
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=0000000000)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856802874) - [Paradox Mods](https://mods.paradoxplaza.com/mods/172338/Any)
 
 ## Limitations
 
-Incompatible with any mod that modifies the game file `/game/common/country_creation/00_releasable_countries.txt`.
+There's a few restrictions built into the game engine which as of writing can't be bypassed:
 
-You still need to own the capital state in order to release a nation.
+1. You must own the capital state of the country you're releasing, i.e. no releasing Germany as just Alsace-Lorraine when playing France.
+
+2. You can't release a country whose capital is the same as yours (common sense).
+
+3. Decentralised nations can't be released, they never appear in the list of releasable countries.
 
 ## Screenshots
 
@@ -32,8 +36,8 @@ You still need to own the capital state in order to release a nation.
 ## More Victoria 3 mods
 
 - Add Nations Panel - [GitHub](https://github.com/karlmantle/v3-add-nations-panel)
-- All Tags Releasable - [GitHub](https://github.com/karlmantle/v3-all-tags-releasable)
+- All Tags Releasable - [GitHub](https://github.com/karlmantle/v3-all-tags-releasable) - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856802874) - [Paradox Mods](https://mods.paradoxplaza.com/mods/172338/Any)
 - Decentralised World - [GitHub](https://github.com/karlmantle/v3-decentralised-world)
 - New State Traits - [GitHub](https://github.com/karlmantle/v3-new-state-traits)
-- Observer Mode Button - [GitHub](https://github.com/karlmantle/v3-observer-mode-button)
-- Realistic Starting Literacy - [GitHub](https://github.com/karlmantle/v3-realistic-starting-literacy)
+- Observer Mode Button - [GitHub](https://github.com/karlmantle/v3-observer-mode-button) - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856253657) - [Paradox Mods](https://mods.paradoxplaza.com/mods/172214/Any)
+- Realistic Starting Literacy - [GitHub](https://github.com/karlmantle/v3-realistic-starting-literacy) - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856283625) - [Paradox Mods](https://mods.paradoxplaza.com/mods/172215/Any)
